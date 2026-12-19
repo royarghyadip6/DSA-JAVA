@@ -1935,6 +1935,20 @@ Container creates the object → injects dependencies → calls `@PostConstruct`
 
 I use `@PostConstruct` to validate config. I do not call other microservices there; I use `ApplicationReadyEvent` if I need the whole context up.
 
+**Interview Ready answer of full Bean Lifecycle**
+
+```text
+1. Bean instantiation.
+2. Dependency injection.
+3. Aware interface callbacks, if implemented.
+4. BeanPostProcessor before initialization.
+5. Bean Initialization callbacks such as @PostConstruct.
+6. BeanPostProcessor after initialization.
+7. Bean is ready to use.
+8. Destruction callback such as @PreDestroy.
+9. Bean destruction happens through DisposableBean.destroy().
+```
+
 ---
 
 ### Q. How does a Spring MVC request flow?

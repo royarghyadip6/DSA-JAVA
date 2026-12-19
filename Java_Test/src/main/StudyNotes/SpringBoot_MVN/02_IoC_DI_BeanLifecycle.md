@@ -243,6 +243,20 @@ Memorize this sequence. Interviews walk it.
 
 `InitializingBean` / `DisposableBean` couple you to Spring. Prefer `@PostConstruct` / `@PreDestroy` or `initMethod`/`destroyMethod` on `@Bean`.
 
+**Interview Ready answer of Bean Lifecycle**
+
+```text
+1. Bean instantiation.
+2. Dependency injection.
+3. Aware interface callbacks, if implemented.
+4. BeanPostProcessor before initialization.
+5. Bean Initialization callbacks such as @PostConstruct.
+6. BeanPostProcessor after initialization.
+7. Bean is ready to use.
+8. Destruction callback such as @PreDestroy.
+9. Bean destruction happens through DisposableBean.destroy().
+```
+
 ---
 
 ## 7. BeanPostProcessor vs BeanFactoryPostProcessor
